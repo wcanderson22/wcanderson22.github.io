@@ -28,10 +28,6 @@ You can read more about my work on my
 
 ## Publications
 
-My research has been published in journals including
-*Journal of Avian Biology*, *Evolution Letters*, and
-*Check List*.
-
 View my [Publications](/publications/) page for a complete
 list of published and accepted manuscripts.
 
