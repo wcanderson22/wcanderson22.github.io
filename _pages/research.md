@@ -21,7 +21,7 @@ My research investigates sex chromosome evolution in birds, with particular emph
 
 Current projects investigate neo-sex chromosome evolution in North American chickadees (*Poecile*) and chromosomal rearrangements in Northern House Wrens (*Troglodytes aedon*).
 
-[**Explore Sex Chromosome Evolution Research →**](/research/sex-chromosomes/)
+[**Sex Chromosome Evolution Research →**](/research/sex-chromosomes/)
 
 ---
 
@@ -33,7 +33,7 @@ My research explores the genomic architecture of divergence, focusing on how str
 
 I investigate these processes in several avian systems, including hybridization between eastern and western Northern House Wrens and between Black-capped and Carolina Chickadees. These systems provide opportunities to examine how different genomic regions contribute to divergence and how evolutionary processes vary across geographic contexts.
 
-[**Explore Genomic Divergence and Hybridization Research →**](/research/hybridization/)
+[**Genomic Divergence and Hybridization Research →**](/research/hybridization/)
 
 ---
 
@@ -45,7 +45,7 @@ My research integrates genomic, morphological, and behavioral data to investigat
 
 Current projects include investigating evolutionary differentiation within the Northern Pygmy-Owl (*Glaucidium gnoma*) complex and comparative phylogenomic relationships across chickadees and their relatives (Paridae).
 
-[**Explore Avian Phylogeography and Speciation Research →**](/research/phylogeography/)
+[**Avian Phylogeography and Speciation Research →**](/research/phylogeography/)
 
 ---
 
